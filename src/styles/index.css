@@ -111,6 +111,17 @@ body {
   outline-offset: 2px;
 }
 
+/* Radix Select drop-down: short fade/slide on open. */
+.select-content[data-state='open'] {
+  animation: select-in 140ms ease-out;
+}
+@keyframes select-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

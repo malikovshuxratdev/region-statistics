@@ -1,9 +1,8 @@
 import { useTranslation } from 'react-i18next'
-import { RiArrowDownSLine } from '@remixicon/react'
 
 import type { RegionKey, RegionSummary } from '@/features/regions/types'
 import { formatDecimal, formatInt } from '@/shared/helpers'
-import { Badge, Meter, StatTile } from '@/shared/ui'
+import { Badge, Meter, Select, StatTile } from '@/shared/ui'
 
 /** "Hududiy pasport" — the selected region, fields as in texnologik_karta_geo_v6.html. */
 export function RegionPassport({
@@ -19,26 +18,13 @@ export function RegionPassport({
   const mlrd = t('passport.mlrd')
   return (
     <div className="flex h-full flex-col gap-5">
-      <div className="flex flex-col gap-1.5">
-        <label htmlFor="passport-region" className="text-xs font-bold tracking-[0.12em] text-muted uppercase">
-          {t('passport.eyebrow')}
-        </label>
-        <div className="relative">
-          <select
-            id="passport-region"
-            value={region.key}
-            onChange={(event) => onSelect(event.target.value as RegionKey)}
-            className="min-h-12 w-full cursor-pointer appearance-none rounded-xl border border-line-strong bg-surface py-2 pr-10 pl-3 text-xl font-extrabold text-ink"
-          >
-            {regions.map((r) => (
-              <option key={r.key} value={r.key}>
-                {r.name}
-              </option>
-            ))}
-          </select>
-          <RiArrowDownSLine aria-hidden className="pointer-events-none absolute top-1/2 right-3 size-5 -translate-y-1/2 text-muted" />
-        </div>
-      </div>
+      <Select<RegionKey>
+        label={t('passport.eyebrow')}
+        size="lg"
+        value={region.key}
+        onChange={onSelect}
+        options={regions.map((r) => ({ value: r.key, label: r.name }))}
+      />
 
       <div className="grid grid-cols-2 gap-3">
         <StatTile label={t('passport.companies')} value={formatInt(region.companies)} hint="2025" />
