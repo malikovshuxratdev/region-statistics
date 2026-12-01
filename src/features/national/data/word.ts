@@ -6,7 +6,6 @@
 
 export const DOC = {
   title: '4 va 7-bandlardagi tashabbuslarni asoslash',
-  subtitle: 'Prezident huzurida muhokama qilish uchun tahliliy maʼlumot va savol-javoblar',
   intro:
     '4-band ilm-fan va sanoat kooperatsiyasining amaliy mexanizmini, 7-band esa ushbu mexanizmni respublika miqyosida muvofiqlashtirish, rejalashtirish va monitoring qilish tizimini nazarda tutadi.',
 } as const

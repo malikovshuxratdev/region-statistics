@@ -11,7 +11,6 @@ export function WordSections() {
     <>
       <header className="rounded-[var(--radius-card)] bg-navy px-6 py-8 text-white sm:px-10">
         <h2 className="text-2xl font-extrabold tracking-tight sm:text-[30px]">{DOC.title}</h2>
-        <p className="mt-1 text-white/75">{DOC.subtitle}</p>
         <p className="mt-4 max-w-4xl text-[15px] leading-relaxed text-white/85">{DOC.intro}</p>
       </header>
 
