@@ -247,30 +247,6 @@ export const CASES: CaseStudy[] = [
   },
 ]
 
-/* ───────────── III. Prezidentga ogʻzaki axborot berish uchun matn ───────────── */
-
-export const BRIEFING = {
-  title: 'Prezidentga ogʻzaki axborot berish uchun matn',
-  greeting: 'Hurmatli Prezident!',
-  paragraphs: [
-    'Respublikamizdagi ilmiy loyihalar va ilmiy kadrlar bazasini hududlarning sanoat ixtisoslashuvi bilan dastlabki solishtirish natijalari ilmiy tadqiqotlarni iqtisodiyotning istiqboldagi texnologik ehtiyojlariga yanada kengroq yoʻnaltirish zarurligini koʻrsatmoqda.',
-    'Shu maqsadda ikkita oʻzaro bogʻliq mexanizmni joriy etishni taklif etamiz.',
-    'Birinchisi — sanoat korxonalarining texnologik muammolari asosida universitetlar va ilmiy tashkilotlarga maqsadli ilmiy buyurtmalar berish, yaratilgan ishlanmalarni korxonalarda sinovdan oʻtkazish va tijoratlashtirish.',
-    'Ikkinchisi — Oʻzbekistonning ilmiy-texnologik rivojlanish xaritasini shakllantirish orqali sanoat ehtiyojlari, ilmiy loyihalar, tadqiqotchilar, laboratoriyalar va startaplarni yagona tizimga birlashtirish.',
-    'Dastlab togʻ-kon va metallurgiya, avtomobilsozlik hamda kimyo sanoati tarmoqlarida ushbu mexanizmni sinov tariqasida joriy etishni taklif etamiz.',
-    'Natijada har bir texnologik vazifa boʻyicha ilmiy ijrochi, moliyalashtirish manbasi, sanoat sinovi maydoni va kutilayotgan iqtisodiy samarani aniq belgilash imkoniyati yaratiladi.',
-    'Eng asosiysi, ilmiy faoliyat natijadorligini nafaqat bajarilgan loyihalar soni, balki korxonalarda joriy etilgan texnologiyalar, yaratilgan mahsulotlar va olingan iqtisodiy samara orqali ham baholash tizimi shakllantiriladi.',
-  ],
-  openTitle: 'Taqdimotdan oldin aniqlashtirilishi shart boʻlgan masalalar',
-  open: [
-    'Surxondaryoda junni qayta ishlash tanlovi gʻolibi, shartnoma va sinov korxonasi.',
-    'Samarqand davlat universiteti loyihasining sanoat hamkori va sinov uchastkasi.',
-    'Navoiy mikrokalsit korxonasining haqiqiy ishlab chiqarish, sotuv, takroriy buyurtmalar va ilmiy tashkilot daromadi.',
-  ],
-  sources:
-    'Manbalar: ilova — «Taklif va tashabbuslar», 4 va 7-bandlar; avvalgi tahlilda keltirilgan Stat.uz / SIAT, 2021–2026-yillar loyihalar va doktorantura bazalari; yuqoridagi normativ hujjat va tanlov havolalari. Ushbu hujjat avvalgi tahlilni Word shakliga keltiradi, yangi mustaqil tekshiruv oʻtkazilmagan. Tasdiqlanmagan maʼlumotlarni erishilgan natija sifatida taqdim etish tavsiya etilmaydi.',
-} as const
-
 /** "Metodika va manbalar" block of texnologik_karta.html, verbatim. */
 export const HTML_METHOD = [
   'Sanoat sonlari oldingi tahlildan koʻchirildi: korxonalar 2025-yil 1-iyul, hajm 2025-yil. Ushbu faylda Stat.uz bilan jonli ulanish yoʻq.',

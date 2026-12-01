@@ -1,10 +1,10 @@
 import { useTranslation } from 'react-i18next'
 
-import { Band4, Band7Kpi, Band7MapQa, Band7Numbers, Band7Pilot, Band7Regions, Briefing, CaseStudies } from '@/features/national/components'
-import { BAND4, BAND7, BRIEFING, CASES_TITLE, DOC, HTML_METHOD } from '@/features/national/data/word'
+import { Band4, Band7Kpi, Band7MapQa, Band7Numbers, Band7Pilot, Band7Regions, CaseStudies } from '@/features/national/components'
+import { BAND4, BAND7, CASES_TITLE, DOC, HTML_METHOD } from '@/features/national/data/word'
 import { Card, SectionHeading } from '@/shared/ui'
 
-/** The Word document, in its own order (I → II → III), then the source page's methodology. */
+/** The Word document, in its own order (I → II), then the source page's methodology. */
 export function WordSections() {
   const { t } = useTranslation()
   return (
@@ -29,11 +29,6 @@ export function WordSections() {
         <Band7MapQa />
         <Band7Pilot />
         <Band7Kpi />
-      </section>
-
-      <section aria-labelledby="axborot" className="scroll-mt-6">
-        <SectionHeading id="axborot" eyebrow="III" title={BRIEFING.title} />
-        <Briefing />
       </section>
 
       <section aria-labelledby="metodika" className="scroll-mt-6">
