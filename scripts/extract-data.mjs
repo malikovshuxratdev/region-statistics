@@ -3,14 +3,14 @@
  * Extracts the region dataset embedded in `texnologik_karta.html`
  * (`const D=[...]`) and writes a normalized JSON the app fetches at runtime.
  *
- * Usage: node scripts/extract-data.mjs <path-to-texnologik_karta.html>
+ * Usage: node scripts/extract-data.mjs <path-to-texnologik_karta_geo_v6.html>
  *
  * Values are copied as they are. Only two technical changes:
  *  - region name → stable map key (matches `UZ_REGIONS` in uzRegionMap.ts)
  *  - schematic polygons are dropped (the app draws real region contours)
  */
 import { readFileSync, writeFileSync } from 'node:fs'
-import { resolve } from 'node:path'
+import { basename, resolve } from 'node:path'
 
 const source = process.argv[2]
 if (!source) {
@@ -59,6 +59,10 @@ const regions = raw.map((region) => {
     name: region.name,
     companies: region.companies,
     volume: region.volume,
+    /** Innovatsion faoliyat, 2024, mlrd so'm (texnologik_karta_geo_v6.html) */
+    innovation: region.innovation ?? null,
+    output: region.output ?? null,
+    rd: region.rd ?? null,
     sectors: splitList(region.sector),
     tech: String(region.tech ?? '').trim(),
     firms: String(region.firms ?? '').trim(),
@@ -89,6 +93,6 @@ function splitList(text, separator = ';') {
 }
 
 const out = resolve(import.meta.dirname, '../public/data/regions.json')
-writeFileSync(out, JSON.stringify({ generatedFrom: 'texnologik_karta.html', regions }))
+writeFileSync(out, JSON.stringify({ generatedFrom: basename(source), regions }))
 const projects = regions.reduce((sum, region) => sum + region.projects.length, 0)
 console.log(`Wrote ${regions.length} regions, ${projects} projects → ${out}`)

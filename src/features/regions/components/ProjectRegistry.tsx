@@ -1,6 +1,6 @@
 import { useDeferredValue, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { RiArrowLeftSLine, RiArrowRightSLine, RiDownload2Line, RiSearchLine } from '@remixicon/react'
+import { RiArrowLeftSLine, RiArrowRightSLine, RiDownload2Line, RiPrinterLine, RiSearchLine } from '@remixicon/react'
 
 import type { RegionSummary } from '@/features/regions/types'
 import { downloadCsv, formatInt } from '@/shared/helpers'
@@ -39,10 +39,16 @@ export function ProjectRegistry({ region }: { region: RegionSummary }) {
     <Card
       title={t('registry.title', { name: region.name, count: rows.length })}
       actions={
-        <Button onClick={exportCsv} disabled={!rows.length} className="no-print">
-          <RiDownload2Line aria-hidden className="size-4" />
-          {t('registry.csv')}
-        </Button>
+        <div className="no-print flex flex-wrap gap-2">
+          <Button onClick={exportCsv} disabled={!rows.length}>
+            <RiDownload2Line aria-hidden className="size-4" />
+            {t('registry.csv')}
+          </Button>
+          <Button variant="ghost" onClick={() => window.print()}>
+            <RiPrinterLine aria-hidden className="size-4" />
+            {t('registry.print')}
+          </Button>
+        </div>
       }
     >
       <div className="no-print mb-4 flex flex-col gap-3 md:flex-row">

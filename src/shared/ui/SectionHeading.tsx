@@ -15,7 +15,7 @@ export function SectionHeading({
 }) {
   return (
     <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
-      <div className="max-w-3xl">
+      <div className="max-w-5xl min-w-0">
         {eyebrow && (
           <p className="mb-2 text-xs font-bold tracking-[0.14em] text-brand uppercase">{eyebrow}</p>
         )}

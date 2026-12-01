@@ -14,7 +14,7 @@ export function RegionRanking({
 }: {
   regions: RegionSummary[]
   metric: MetricId
-  selectedKey: RegionKey
+  selectedKey: RegionKey | undefined
   onSelect: (key: RegionKey) => void
 }) {
   const { t } = useTranslation()

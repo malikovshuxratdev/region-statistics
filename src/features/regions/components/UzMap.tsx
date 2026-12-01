@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 import { type MetricId, metricValue } from '@/features/regions/constants'
@@ -6,17 +6,42 @@ import { UZ_MAP_VIEWBOX, UZ_REGIONS } from '@/features/regions/data/uzRegionMap'
 import { formatMetric, mapFill } from '@/features/regions/helpers'
 import type { RegionKey, RegionSummary } from '@/features/regions/types'
 
-/** Source rule: labels turn white above 65% of the maximum. */
-const lightLabel = (t: number) => t > 0.65
+/** Selected region: a thin dark outline that follows its own border (no extra colour). */
+const SELECTED_STROKE = 'var(--ink)'
 
-/** Source selection colour. */
-const SELECTED = '#ed9c27'
+/** Region names sit on every fill shade, so they get a white halo (as in geo_v6). */
+const LABEL_HALO = {
+  paintOrder: 'stroke',
+  stroke: '#ffffff',
+  strokeWidth: 2.6,
+  strokeLinejoin: 'round',
+  strokeOpacity: 0.92,
+} as const
 
 type Hover = { key: RegionKey; x: number; y: number }
 
+/** Below this drawn width the map labels are enlarged and the small eastern regions go unlabelled. */
+const NARROW_WIDTH = 560
+const NARROW_LABEL_SCALE = 1.75
+const UNLABELLED_WHEN_NARROW: readonly string[] = ['tashkent-region', 'namangan', 'fergana', 'andijon', 'syrdarya']
+
+/** Width the SVG is drawn at, so label sizes can follow it. */
+function useWidth(ref: React.RefObject<HTMLElement | null>) {
+  const [width, setWidth] = useState(0)
+  useEffect(() => {
+    const node = ref.current
+    if (!node) return
+    const observer = new ResizeObserver(([entry]) => setWidth(entry.contentRect.width))
+    observer.observe(node)
+    return () => observer.disconnect()
+  }, [ref])
+  return width
+}
+
 /**
  * Choropleth of the 14 regions (contours from anjumanlar.uz, Figma 73:1342).
- * Click / Enter selects a region; hover shows "name: value".
+ * Only region names are written on the map (as in geo_v6); the value shows
+ * on hover and in the ranking. Click / Enter selects a region.
  */
 export function UzMap({
   regions,
@@ -26,12 +51,14 @@ export function UzMap({
 }: {
   regions: RegionSummary[]
   metric: MetricId
-  selectedKey: RegionKey
+  selectedKey: RegionKey | undefined
   onSelect: (key: RegionKey) => void
 }) {
   const { t } = useTranslation()
   const wrapRef = useRef<HTMLDivElement>(null)
   const [hover, setHover] = useState<Hover | null>(null)
+  const narrow = useWidth(wrapRef) < NARROW_WIDTH
+  const labelScale = narrow ? NARROW_LABEL_SCALE : 1
 
   const byKey = useMemo(() => new Map(regions.map((r) => [r.key, r])), [regions])
   const max = Math.max(...regions.map((r) => metricValue(r, metric)), 1)
@@ -74,29 +101,36 @@ export function UzMap({
           )
         })}
 
-        {selectedShape && (
-          <path d={selectedShape.d} fill="none" stroke={SELECTED} strokeWidth={3} strokeLinejoin="round" pointerEvents="none" />
+        {selectedShape && selectedKey !== 'tashkent-city' && (
+          <path
+            d={selectedShape.d}
+            fill="none"
+            stroke={SELECTED_STROKE}
+            strokeWidth={1.3}
+            strokeLinejoin="round"
+            pointerEvents="none"
+          />
         )}
 
-        {UZ_REGIONS.filter((shape) => shape.key !== 'tashkent-city').map((shape) => {
-          const region = byKey.get(shape.key as RegionKey)
-          const { x, y, size } = shape.label
+        {UZ_REGIONS.filter(
+          (shape) => shape.key !== 'tashkent-city' && !(narrow && UNLABELLED_WHEN_NARROW.includes(shape.key)),
+        ).map((shape) => {
+          const { x, y } = shape.label
+          const size = shape.label.size * labelScale
           return (
-            <g
+            <text
               key={`label-${shape.key}`}
               aria-hidden
+              x={x}
+              y={y + size}
+              fontSize={size * 1.12}
+              fontWeight={shape.key === selectedKey ? 800 : 700}
+              fill="var(--map-label)"
               className="pointer-events-none"
-              style={{ fill: lightLabel(ratio(region)) ? '#ffffff' : 'var(--map-label)' }}
+              style={LABEL_HALO}
             >
-              <text x={x} y={y + size} fontSize={size * 1.08} fontWeight={700}>
-                {shape.short}
-              </text>
-              {region && (
-                <text x={x} y={y + size * 2.35} fontSize={size * 1.15} fontWeight={800}>
-                  {formatMetric(region, metric)}
-                </text>
-              )}
-            </g>
+              {shape.short}
+            </text>
           )
         })}
 
@@ -104,6 +138,7 @@ export function UzMap({
           region={byKey.get('tashkent-city')}
           metric={metric}
           selected={selectedKey === 'tashkent-city'}
+          scale={labelScale}
           onSelect={() => onSelect('tashkent-city')}
           onKeyDown={keyHandler('tashkent-city')}
           onHover={(event) => track('tashkent-city', event)}
@@ -131,6 +166,7 @@ function TashkentCityCallout({
   region,
   metric,
   selected,
+  scale,
   onSelect,
   onKeyDown,
   onHover,
@@ -138,6 +174,8 @@ function TashkentCityCallout({
   region: RegionSummary | undefined
   metric: MetricId
   selected: boolean
+  /** Enlarges the callout around its pin on narrow screens. */
+  scale: number
   onSelect: () => void
   onKeyDown: (event: React.KeyboardEvent) => void
   onHover: (event: React.PointerEvent) => void
@@ -152,25 +190,30 @@ function TashkentCityCallout({
       onClick={onSelect}
       onKeyDown={onKeyDown}
       onPointerMove={onHover}
+      transform={scale === 1 ? undefined : `translate(588 254) scale(${scale}) translate(-588 -254)`}
       className="cursor-pointer outline-none"
     >
-      <line x1={562} y1={236} x2={585} y2={251} stroke="var(--muted)" strokeWidth={0.9} />
-      <circle cx={588} cy={253.9} r={5} fill="var(--brand-strong)" stroke={selected ? SELECTED : '#ffffff'} strokeWidth={selected ? 2.5 : 1.4} />
-      <rect
-        x={494}
-        y={210}
-        width={72}
-        height={28}
-        rx={6}
-        fill="var(--surface)"
-        stroke={selected ? SELECTED : 'var(--line-strong)'}
-        strokeWidth={selected ? 2.5 : 0.9}
+      <line x1={556} y1={232} x2={585} y2={251} stroke="var(--muted)" strokeWidth={0.9} />
+      <circle
+        cx={588}
+        cy={253.9}
+        r={selected ? 5.5 : 4.5}
+        fill={selected ? 'var(--ink)' : 'var(--brand-strong)'}
+        stroke="#ffffff"
+        strokeWidth={1.4}
       />
-      <text x={530} y={222} fontSize={8.4} fontWeight={700} textAnchor="middle" fill="var(--map-label)">
+      <rect
+        x={498}
+        y={214}
+        width={62}
+        height={19}
+        rx={5}
+        fill={selected ? 'var(--ink)' : 'var(--surface)'}
+        stroke={selected ? 'var(--ink)' : 'var(--line-strong)'}
+        strokeWidth={0.9}
+      />
+      <text x={529} y={226.6} fontSize={8.6} fontWeight={800} textAnchor="middle" fill={selected ? '#ffffff' : 'var(--map-label)'}>
         Toshkent sh.
-      </text>
-      <text x={530} y={233.5} fontSize={9.4} fontWeight={800} textAnchor="middle" fill="var(--brand-strong)">
-        {formatMetric(region, metric)}
       </text>
     </g>
   )

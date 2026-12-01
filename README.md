@@ -14,8 +14,9 @@ npm run lint
 
 ## Ma'lumotlar
 
-- `public/data/regions.json` — `texnologik_karta.html` ichidagi ma'lumotdan yasaladi:
-  `node scripts/extract-data.mjs ~/Desktop/texnologik_karta.html`
+- `public/data/regions.json` — `texnologik_karta_geo_v6.html` ichidagi ma'lumotdan yasaladi
+  (2024-yil innovatsion ko'rsatkichlari bilan):
+  `node scripts/extract-data.mjs ~/Desktop/texnologik_karta_geo_v6.html`
 - `src/features/national/data/word.ts` — `4_7_band_asoslantirish.docx` ning toʻliq matni
   (kirilldan lotinga oʻgirilgan, hech narsa qoʻshilmagan).
 - Xarita konturlari — `anjumanlar.uz` loyihasidagi `uzRegionMap.ts` (Figma 73:1342).
@@ -34,5 +35,5 @@ src/
 └── styles/         Tailwind + dizayn tokenlari (faqat yorug')
 ```
 
-Tanlangan hudud, ko'rsatkich va bo'lim URL'da saqlanadi
+Sahifa ochilganda hech qaysi hudud tanlanmagan bo'ladi. Tanlangan hudud, ko'rsatkich va bo'lim URL'da saqlanadi
 (`?hudud=navoi&korsatkich=industryShare&bolim=tashkilotlar`) — havolani ulashish mumkin.

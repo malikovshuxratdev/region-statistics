@@ -1,7 +1,9 @@
 /**
- * Full content of "4_7_band_asoslantirish.docx", transliterated from Cyrillic
- * to Latin script. Nothing is added or reworded; omitted only the one line
- * about the Word conversion of the calculator.
+ * Content of "4_7_band_asoslantirish.docx", transliterated from Cyrillic to
+ * Latin script. Nothing is added or reworded. Left out on request: the
+ * subtitle about the discussion with the President and section III (the
+ * oral briefing text); also the one line about the Word conversion of the
+ * calculator.
  */
 
 export const DOC = {
@@ -245,14 +247,3 @@ export const CASES: CaseStudy[] = [
     },
   },
 ]
-
-/** "Metodika va manbalar" block of texnologik_karta.html, verbatim. */
-export const HTML_METHOD = [
-  'Sanoat sonlari oldingi tahlildan koʻchirildi: korxonalar 2025-yil 1-iyul, hajm 2025-yil. Ushbu faylda Stat.uz bilan jonli ulanish yoʻq.',
-  'Tarmoqlar va korxonalar yoʻnaltiruvchi tavsiyalar, toʻliq IFUT-2 registri emas.',
-  'Loyiha fan guruhi orqali saralanadi; bu aniq sanoat mosligi yoki joriy etilganlikni anglatmaydi.',
-  'Loyihalar: 2021–2026 loyihalar — 04.11.2026.xlsx; turi va mavzusi mavjud yozuvlar. Hudud manzil matnidan aniqlangan. Aniqlanmagan loyiha: 1.',
-  'Ilmiy kadrlar: adminstratsiya_uchun_data-1794502643946.xlsx. Shaxs identifikatori boʻyicha hudud ichida takrorlar chiqarildi. Hududi tashkilot nomidan aniqlanmagan shaxslar: 16128; ayrim shaxslar bir nechta hududda boʻlishi mumkin. Qabul maqomi faol tadqiqotchilar soniga teng emas.',
-  'Texnik va tabiiy fanlar: 01, 02, 03, 04, 05, 06, 11, 15 kod guruhlari. Shaxsiy maʼlumotlar HTMLga kiritilmagan.',
-  'Stat.uz · SIAT · Sanoat faoliyat turlari',
-] as const

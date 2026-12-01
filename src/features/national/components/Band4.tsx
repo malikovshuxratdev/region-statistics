@@ -36,7 +36,7 @@ export function Band4() {
       </Card>
 
       <Card title={BAND4.legalTitle}>
-        <SimpleTable head={BAND4.legalHead} rows={BAND4.legal.map((row) => [row.doc, row.link])} />
+        <SimpleTable head={BAND4.legalHead} align={['left', 'left']} rows={BAND4.legal.map((row) => [row.doc, row.link])} />
         <Note>{BAND4.legalNote}</Note>
       </Card>
     </div>

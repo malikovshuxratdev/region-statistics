@@ -1,5 +1,5 @@
 import { CASES } from '@/features/national/data/word'
-import { Card } from '@/shared/ui'
+import { Card, LinkifiedText } from '@/shared/ui'
 
 import { Note } from './Note'
 import { QaTable } from './QaTable'
@@ -13,7 +13,7 @@ export function CaseStudies() {
           <div className="flex flex-col gap-4">
             {item.text.map((p) => (
               <p key={p} className="text-[15px] leading-relaxed text-ink-2">
-                {p}
+                <LinkifiedText>{p}</LinkifiedText>
               </p>
             ))}
             <QaTable rows={item.qa} />

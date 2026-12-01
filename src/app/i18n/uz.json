@@ -7,29 +7,43 @@
     "retry": "Qayta urinish"
   },
   "hero": {
-    "eyebrow": "O‘zbekiston · Hudud statistikasi",
-    "title": "Hudud statistikasi",
+    "title": "O‘zbekiston · Hududiy texnologik karta",
     "subtitle": "Sanoat ixtisoslashuvi × ilmiy loyihalar × ilmiy kadrlar | 2021–2026",
     "companies": "Sanoat korxonalari",
     "companiesSub": "2025-yil 1-iyul",
     "volume": "Sanoat hajmi",
     "volumeSub": "trln so‘m · hududlar yig‘indisi",
-    "projects": "Ilmiy loyiha yozuvlari",
+    "projects": "Ilmiy loyihalar",
     "projectsSub": "2021–2026 · respublika",
     "researchers": "Ilmiy kadrlar bazasi",
-    "researchersSub": "Noyob shaxslar · respublika"
+    "researchersSub": "Respublika bo‘yicha",
+    "innovation": "Innovatsion xarajatlar",
+    "innovationSub": "mlrd so‘m · 2024",
+    "output": "Innovatsion tovarlar, ishlar va xizmatlar",
+    "outputSub": "mlrd so‘m · 2024",
+    "rd": "Ilmiy-tadqiqot va ishlanmalar xarajatlari",
+    "rdSub": "mlrd so‘m · 2024",
+    "innovators": "Innovatsiya joriy qilgan tashkilotlar",
+    "innovatorsSub": "ta · 2024 · respublika",
+    "groupIndustry": "Sanoat va ilm-fan",
+    "groupInnovation": "Innovatsion faoliyat · 2024"
   },
   "map": {
     "title": "Hududlar xaritasi",
-    "hint": "Hududni bosing yoki ro‘yxatdan tanlang.",
+    "hint": "Hududni xaritada bosing yoki ro‘yxatdan tanlang.",
+    "metric": "Ko‘rsatkich",
     "low": "Past",
-    "high": "Yuqori"
+    "high": "Yuqori",
+    "unit2024": "mlrd so‘m · 2024"
   },
   "metrics": {
     "volume": "Sanoat hajmi",
     "companies": "Korxonalar soni",
     "projectCount": "Loyihalar soni",
     "accepted": "Qabul qilingan izlanuvchilar",
+    "innovation": "Innovatsion xarajatlar (2024, mlrd so‘m)",
+    "output": "Innovatsion tovarlar, ishlar va xizmatlar (2024, mlrd so‘m)",
+    "rd": "Ilmiy-tadqiqot xarajatlari (2024, mlrd so‘m)",
     "industryShare": "Sanoatga potensial aloqador loyihalar ulushi"
   },
   "passport": {
@@ -38,18 +52,28 @@
     "volume": "Sanoat hajmi",
     "projects": "Ilmiy loyihalar",
     "projectsSub": "manzil bo‘yicha",
-    "accepted": "Qabul maqomidagi izlanuvchilar",
+    "accepted": "Izlanuvchilar",
     "acceptedSub": "qisman hududiy tasnif",
     "sectors": "Sanoat ixtisoslashuvi",
     "tech": "Ustuvor texnologiyalar (taklif)",
     "firms": "Tayanch korxonalar (misollar)",
     "potential": "Ilmiy salohiyat",
-    "potentialText": "{{linked}} ta potensial sanoat loyihasi / {{total}} ta loyiha · {{technical}} nafar texnik va tabiiy fanlarda qabul maqomida",
-    "potentialNote": "Jami hududga biriktirilgan noyob shaxslar: {{researchers}}. Aniq sanoat muvofiqligi: baholanmagan."
+    "potentialText": "{{linked}} ta potensial sanoat loyihasi / {{total}} ta loyiha · {{technical}} nafar texnik va tabiiy fanlar bo‘yicha tadqiqotchi",
+    "innovationTitle": "Innovatsion faoliyat · 2024",
+    "innovation": "Innovatsion xarajatlar",
+    "output": "Innovatsion tovarlar, ishlar va xizmatlar",
+    "rd": "Ilmiy-tadqiqot va ishlanmalar xarajatlari",
+    "mlrd": "mlrd so‘m",
+    "placeholder": "Hududni tanlang",
+    "emptyTitle": "Hudud tanlanmagan",
+    "emptyText": "Xaritada yoki quyidagi ro‘yxatda hududni bosing — uning pasporti, ilmiy loyihalari va tashkilotlari ochiladi.",
+    "clear": "Tanlovni bekor qilish"
   },
   "detail": {
     "loyihalar": "Ilmiy loyihalar reyestri",
-    "tashkilotlar": "Ilmiy tashkilotlar va izlanuvchilar"
+    "tashkilotlar": "Ilmiy tashkilotlar va izlanuvchilar",
+    "emptyTitle": "Loyihalar va tashkilotlar",
+    "emptyText": "Hudud tanlangach, shu yerda uning ilmiy loyihalar reyestri va ilmiy tashkilotlari chiqadi."
   },
   "orgs": {
     "title": "Ilmiy tashkilotlar va izlanuvchilar",
@@ -76,12 +100,25 @@
       "period": "Muddat",
       "amount": "Mablag‘, so‘m",
       "sort": "Saralash"
-    }
+    },
+    "print": "Chop etish / PDF"
   },
   "compare": {
     "title": "Hududlar taqqoslanishi"
   },
-  "method": {
-    "title": "Metodika va manbalar"
+  "sources": {
+    "title": "Innovatsion indikatorlar manbasi",
+    "statLink": "Stat.uz — O‘zbekistonda fan va innovatsiya, 29.07.2025, 3, 5, 6-betlar",
+    "siatLink": "SIAT — innovatsiya joriy qilgan tashkilotlar",
+    "text": "Innovatsion xarajatlar barcha moliyalashtirish manbalari va tarmoqlarni qamrab oladi. Tashkilotlar soni faqat respublika bo‘yicha berilgan."
+  },
+  "nav": {
+    "label": "Bo‘limlar",
+    "map": "Xarita",
+    "region": "Hudud",
+    "compare": "Taqqoslash",
+    "band4": "4-band",
+    "band7": "7-band",
+    "sources": "Manbalar"
   }
 }

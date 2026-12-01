@@ -1,9 +1,9 @@
 import { useTranslation } from 'react-i18next'
 
-import { RegionRanking } from '@/features/regions/components'
-import { METRIC_IDS, type MetricId } from '@/features/regions/constants'
+import { MetricSelect, RegionRanking } from '@/features/regions/components'
+import type { MetricId } from '@/features/regions/constants'
 import type { RegionKey, RegionSummary } from '@/features/regions/types'
-import { SectionHeading, SegmentedControl } from '@/shared/ui'
+import { SectionHeading } from '@/shared/ui'
 
 export function ComparisonSection({
   regions,
@@ -14,25 +14,17 @@ export function ComparisonSection({
 }: {
   regions: RegionSummary[]
   metric: MetricId
-  selectedKey: RegionKey
+  selectedKey: RegionKey | undefined
   onMetric: (metric: MetricId) => void
   onSelect: (key: RegionKey) => void
 }) {
   const { t } = useTranslation()
   return (
-    <section aria-labelledby="taqqoslash" className="scroll-mt-6">
+    <section aria-labelledby="taqqoslash" className="scroll-mt-20">
       <SectionHeading
         id="taqqoslash"
         title={t('compare.title')}
-        actions={
-          <SegmentedControl<MetricId>
-            label={t('compare.title')}
-            className="no-print max-w-full"
-            value={metric}
-            onChange={onMetric}
-            options={METRIC_IDS.map((id) => ({ value: id, label: t(`metrics.${id}`) }))}
-          />
-        }
+        actions={<MetricSelect value={metric} onChange={onMetric} className="no-print w-full sm:w-[420px]" />}
       />
       <RegionRanking regions={regions} metric={metric} selectedKey={selectedKey} onSelect={onSelect} />
     </section>
