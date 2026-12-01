@@ -44,7 +44,9 @@
     "innovation": "Innovatsion xarajatlar (2024, mlrd so‘m)",
     "output": "Innovatsion tovarlar, ishlar va xizmatlar (2024, mlrd so‘m)",
     "rd": "Ilmiy-tadqiqot xarajatlari (2024, mlrd so‘m)",
-    "industryShare": "Sanoatga potensial aloqador loyihalar ulushi"
+    "industryShare": "Sanoatga potensial aloqador loyihalar ulushi",
+    "scienceIndex": "Fan–sanoat mosligi indeksi (2026, 0–1)",
+    "scienceTopics": "Tasdiqlangan ilmiy mavzular (2026)"
   },
   "passport": {
     "eyebrow": "Hududiy pasport",
@@ -67,7 +69,9 @@
   },
   "detail": {
     "loyihalar": "Ilmiy loyihalar reyestri",
-    "tashkilotlar": "Ilmiy tashkilotlar va izlanuvchilar"
+    "tashkilotlar": "Ilmiy tashkilotlar va izlanuvchilar",
+    "fan": "Fan va sanoat",
+    "mavzular": "Ilmiy mavzular (2026)"
   },
   "orgs": {
     "title": "Ilmiy tashkilotlar va izlanuvchilar",
@@ -110,7 +114,8 @@
     "label": "Bo‘limlar",
     "map": "Xarita",
     "region": "Hudud",
-    "compare": "Taqqoslash"
+    "compare": "Taqqoslash",
+    "science": "Ilmiy-texnologik xarita"
   },
   "metricsShort": {
     "volume": "Sanoat hajmi",
@@ -120,6 +125,165 @@
     "innovation": "Innovatsion xarajatlar",
     "output": "Innovatsion tovarlar, ishlar va xizmatlar",
     "rd": "Ilmiy-tadqiqot xarajatlari",
-    "industryShare": "Sanoatga potensial aloqador loyihalar ulushi"
+    "industryShare": "Sanoatga potensial aloqador loyihalar ulushi",
+    "scienceIndex": "Fan–sanoat mosligi",
+    "scienceTopics": "Ilmiy mavzular (2026)"
+  },
+  "science": {
+    "title": "Ilmiy-texnologik xarita",
+    "subtitle": "Tadqiqot mavzularining hududlar ixtisoslashuvi va korxonalar profili bilan bogʻliqligi hamda hududlararo transfer imkoniyatlari · 2026",
+    "kpi": {
+      "topics": "Tasdiqlangan tadqiqot mavzulari",
+      "topicsSub": "2026 · daraja.ilmiy.uz",
+      "classified": "Sanoat va agro tarmoqlari mavzulari",
+      "classifiedSub": "jami mavzularning {{share}}%i",
+      "index": "Fan–sanoat mosligi indeksi",
+      "indexSub": "respublika · 0 — mos emas, 1 — toʻliq mos",
+      "clusters": "Ilmiy-ishlab chiqarish klasterlari",
+      "clustersSub": "fan ham, sanoat ham kuchli",
+      "gaps": "Ilmiy boʻshliqlar",
+      "gapsSub": "sanoat kuchli, mahalliy fan sust",
+      "transfer": "Hududlararo transfer salohiyati",
+      "transferSub": "mavzu ekvivalenti · {{share}}%i Toshkent shahridan"
+    },
+    "findings": "Asosiy xulosalar",
+    "structure": {
+      "title": "Sanoat va fan tarkibi",
+      "note": "Tarmoq guruhining sanoat mahsulotidagi va tadqiqot mavzularidagi ulushi, %",
+      "output": "Sanoat mahsuloti",
+      "topics": "Tadqiqot mavzulari"
+    },
+    "types": {
+      "cluster": "Klaster",
+      "gap": "Ilmiy boʻshliq",
+      "lead": "Ilmiy oldinlash",
+      "spec": "Ixtisoslashuv",
+      "none": "Tipsiz"
+    },
+    "typeHints": {
+      "cluster": "sanoat LQ ≥ 1,25 va fan LQ ≥ 1,25",
+      "gap": "sanoat LQ ≥ 1,25, fan LQ < 0,8",
+      "lead": "fan LQ ≥ 1,25, sanoat LQ < 0,8",
+      "spec": "sanoat LQ ≥ 1,25, fan LQ 0,8–1,25"
+    },
+    "matrix": {
+      "title": "Hudud × tarmoq matritsasi",
+      "note": "14 hudud × 13 tarmoq. Katakdagi son — mavzular. Hududlar moslik indeksi boʻyicha tartiblangan. Katakni bossangiz, hudud tanlanadi.",
+      "region": "Hudud",
+      "index": "Indeks",
+      "lq": "LQ — ixtisoslashuv koeffitsiyenti: 1 dan katta boʻlsa, hudud shu tarmoqda respublika oʻrtachasidan kuchli.",
+      "tipTopics": "Mavzular",
+      "tipSci": "Fan LQ",
+      "tipInd": "Sanoat LQ",
+      "noData": "maʼlumot yoʻq"
+    },
+    "sectors": {
+      "title": "Tarmoqlar boʻyicha ilmiy salohiyat",
+      "note": "«Ishlab chiqarish hududlarida» — tarmoq mahsulotining 80%ini beruvchi hududlarda bajarilayotgan mavzular ulushi. «Nomuvofiqlik» — tadqiqotlar va ishlab chiqarishning hududiy taqsimoti orasidagi farq (Dunkan indeksi).",
+      "sector": "Tarmoq",
+      "topics": "Mavzu",
+      "dsc": "DSc",
+      "orgs": "Tashkilot",
+      "tashkent": "Toshkent sh.",
+      "near": "Ishlab chiqarish hududlarida",
+      "mismatch": "Nomuvofiqlik",
+      "leaders": "Yetakchi tashkilotlar (mavzu)"
+    },
+    "balance": {
+      "title": "Hududlarning ilmiy balansi",
+      "note": "10 tarmoq boʻyicha, mavzu ekvivalenti: musbat — ishlanmalarni boshqa hududlarga berish salohiyati (donor), manfiy — jalb qilish ehtiyoji (retsipiyent).",
+      "donor": "Donor",
+      "recipient": "Retsipiyent"
+    },
+    "flows": {
+      "title": "Hududlararo transfer oqimlari",
+      "note": "Gravitatsion model baholari: amaldagi shartnomalar emas, kooperatsiya salohiyati.",
+      "all": "Eng katta 25 oqim",
+      "horizontal": "Gorizontal 20 oqim (Toshkent shahrisiz)",
+      "sector": "Tarmoq",
+      "from": "Manba (ilmiy tashkilotlar)",
+      "to": "Qabul qiluvchi (korxonalar)",
+      "topics": "Mavzu ekv.",
+      "km": "Masofa, km"
+    },
+    "card": {
+      "title": "Tarmoq boʻyicha transfer kartasi",
+      "pick": "Tarmoq",
+      "summary": "{{topics}} mavzu · nomuvofiqlik {{mismatch}}% · transfer salohiyati ≈{{potential}} mavzu",
+      "needs": "Ishlanmalarga ehtiyoji katta hududlar",
+      "production": "ishlab chiqarish",
+      "research": "tadqiqot",
+      "donors": "Ilmiy ortiqcha (donorlar)",
+      "providers": "Yetakchi provayderlar",
+      "mainFlows": "Asosiy oqimlar (mavzu ekv.)",
+      "recipients": "Qabul qiluvchi korxonalar (misol)",
+      "samples": "Namunaviy mavzular",
+      "noTransfer": "Bu tarmoq hududiy mahsulot maʼlumoti yoʻqligi sababli transfer modeliga kiritilmagan."
+    },
+    "proposals": {
+      "title": "Takliflar",
+      "proposal": "Taklif",
+      "content": "Mazmuni",
+      "kpi": "Natija koʻrsatkichi (KPI)",
+      "targets": "Natija koʻrsatkichlari, 2026 → 2028",
+      "indicator": "Koʻrsatkich"
+    },
+    "region": {
+      "title": "Fan–sanoat mosligi · 2026",
+      "high": "Yuqori moslik",
+      "mid": "Oʻrtacha moslik",
+      "low": "Fan mahalliy sanoatdan uzilgan",
+      "cluster": "Klasterlar",
+      "gap": "Ilmiy boʻshliqlar",
+      "lead": "Ilmiy oldinlash",
+      "balance": "Ilmiy balans",
+      "donor": "Donor",
+      "recipient": "Retsipiyent",
+      "topicsLine": "{{topics}} ta tasdiqlangan mavzu (2026), shundan {{sector}} tasi 13 tarmoqda"
+    },
+    "cells": {
+      "title": "{{name}} · fan va sanoat mosligi",
+      "note": "Hududning tipga ega «hudud × tarmoq» kataklari: sanoat va fan LQ, hududdagi tadqiqot yoʻnalishlari (OAK shifri, mavzular soni) va ilmiy tashkilotlar yoki transfer manbasi.",
+      "sector": "Tarmoq",
+      "type": "Tip",
+      "lq": "Sanoat / fan LQ",
+      "directions": "Hududdagi tadqiqot yoʻnalishlari",
+      "orgs": "Ilmiy tashkilot / transfer",
+      "inRegion": "hududda {{count}} ta mavzu",
+      "none": "hududda mavzu yoʻq",
+      "need": "kerakli yoʻnalish",
+      "source": "Manba",
+      "to": "→",
+      "leading": "Yetakchi ilmiy tashkilotlar",
+      "topResearch": "Eng koʻp tadqiqot (mavzu)",
+      "industryLq": "Sanoat ixtisoslashuvi (LQ)",
+      "fields": "Yetakchi fan sohalari (barcha mavzular)",
+      "empty": "Bu hududda tipga ega katak yoʻq."
+    },
+    "topics": {
+      "title": "{{name}} · ilmiy mavzular, 2026 ({{count}})",
+      "note": "Sanoat va agro tarmoqlariga tasniflangan tasdiqlangan dissertatsiya mavzulari. Hudud — mavzu tasdiqlangan tashkilot joylashgan hudud. Shaxsiy maʼlumotlar kiritilmagan.",
+      "search": "Mavzu, tashkilot yoki ixtisoslik boʻyicha qidirish",
+      "allSectors": "Barcha tarmoqlar",
+      "sectorFilter": "Tarmoq",
+      "col": {
+        "title": "Mavzu",
+        "org": "Tashkilot",
+        "specialty": "Ixtisoslik",
+        "degree": "Taʼlim turi",
+        "sector": "Tarmoq"
+      },
+      "object": "Obʼyekt hudud",
+      "loading": "Mavzular yuklanmoqda…",
+      "error": "Mavzularni yuklab boʻlmadi"
+    },
+    "sources": {
+      "title": "Ilmiy-texnologik xarita: manbalar, uslubiyat va cheklovlar",
+      "daraja": "daraja.ilmiy.uz — tasdiqlangan dissertatsiya mavzulari reyestri (2026)",
+      "stat": "stat.uz — tarmoqlar va hududlar boʻyicha relizlar (2026)",
+      "method": "Uslubiyat",
+      "limits": "Cheklovlar",
+      "agency": "Tayyorlagan: Innovatsion rivojlanish agentligi, 2026-yil 1-dekabr."
+    }
   }
 }

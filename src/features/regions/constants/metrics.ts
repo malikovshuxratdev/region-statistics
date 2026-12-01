@@ -10,6 +10,8 @@ export const METRIC_IDS = [
   'output',
   'rd',
   'industryShare',
+  'scienceIndex',
+  'scienceTopics',
 ] as const
 
 export type MetricId = (typeof METRIC_IDS)[number]

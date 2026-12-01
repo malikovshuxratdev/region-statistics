@@ -53,6 +53,13 @@
   --scale-text-2: #ffffff;
   --scale-text-3: #ffffff;
   --scale-text-4: #ffffff;
+  /* Science map cell types (validated as a set: aqua / orange / blue, all-pairs). */
+  --cell-cluster: #1baf7a;
+  --cell-gap: #eb6834;
+  --cell-lead: #3987e5;
+  --cell-spec: #1c5cab;
+  --cell-none: #eef2f7;
+
   --map-empty: #eef1f5;
   --map-stroke: #ffffff;
   --map-label: #0b1a2e;

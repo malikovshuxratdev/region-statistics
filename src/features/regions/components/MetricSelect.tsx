@@ -12,8 +12,11 @@ import { SegmentedControl } from '@/shared/ui'
 export function MetricSelect({
   value,
   onChange,
+  label,
   className,
 }: {
+  /** Accessible name of the group; must differ between controls on the page. */
+  label?: string
   value: MetricId
   onChange: (metric: MetricId) => void
   className?: string
@@ -21,7 +24,7 @@ export function MetricSelect({
   const { t } = useTranslation()
   return (
     <SegmentedControl<MetricId>
-      label={t('map.metric')}
+      label={label ?? t('map.metric')}
       value={value}
       onChange={onChange}
       className={className}

@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 
 import type { RegionKey, RegionSummary } from '@/features/regions/types'
+import { RegionSciencePanel } from '@/features/science/components'
 import { formatDecimal, formatInt } from '@/shared/helpers'
 import { Badge, Meter, Select, StatTile } from '@/shared/ui'
 
@@ -57,6 +58,8 @@ export function RegionPassport({
         </div>
         <Meter value={region.industryShare} tone="industry" className="mt-2 bg-industry/20" />
       </div>
+
+      <RegionSciencePanel regionKey={region.key} />
 
       <dl className="flex flex-col gap-4 text-sm">
         <div>

@@ -4,6 +4,7 @@ import { RiErrorWarningLine, RiRefreshLine } from '@remixicon/react'
 import { DEFAULT_METRIC, METRIC_IDS, type MetricId } from '@/features/regions/constants'
 import { useRegionsQuery } from '@/features/regions/hooks'
 import type { RegionKey } from '@/features/regions/types'
+import { ScienceSection } from '@/features/science/pages'
 import { useUrlParam } from '@/shared/hooks'
 import { Button, Container, StateMessage } from '@/shared/ui'
 
@@ -55,8 +56,9 @@ export function RegionsDashboardPage() {
     <Container className="flex flex-col gap-14">
       <HeroSection regions={regions} />
       <MapSection regions={regions} selected={selected} metric={metric} onMetric={setMetric} onSelect={setRegionKey} />
-      <RegionDetailSection region={selected} />
+      <RegionDetailSection region={selected} regions={regions} />
       <ComparisonSection regions={regions} metric={metric} selectedKey={selected.key} onMetric={setMetric} onSelect={setRegionKey} />
+      <ScienceSection regions={regions} selectedKey={selected.key} onSelect={setRegionKey} />
     </Container>
   )
 }

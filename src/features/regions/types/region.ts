@@ -1,3 +1,5 @@
+import type { RegionScience } from '@/features/science/types'
+
 export type RegionKey =
   | 'andijon'
   | 'namangan'
@@ -56,4 +58,10 @@ export type RegionSummary = Region & {
   industryCount: number
   /** 0–100, computed exactly as the source page does: potensial / jami. */
   industryShare: number
+  /** Ilmiy-texnologik xarita (2026); absent if that file failed to load. */
+  science?: RegionScience
+  /** Fan–sanoat mosligi indeksi, 0…1 (0 when unknown). */
+  scienceIndex: number
+  /** Approved dissertation topics in 2026 (all fields). */
+  scienceTopics: number
 }

@@ -6,6 +6,7 @@ const SECTIONS = [
   ['xarita', 'map'],
   ['hudud', 'region'],
   ['taqqoslash', 'compare'],
+  ['fan-sanoat', 'science'],
 ] as const
 
 /** Navy page header, as in the source page, plus a sticky row of section links. */
