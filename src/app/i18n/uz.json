@@ -111,5 +111,15 @@
     "map": "Xarita",
     "region": "Hudud",
     "compare": "Taqqoslash"
+  },
+  "metricsShort": {
+    "volume": "Sanoat hajmi",
+    "companies": "Korxonalar soni",
+    "projectCount": "Loyihalar soni",
+    "accepted": "Qabul qilingan izlanuvchilar",
+    "innovation": "Innovatsion xarajatlar",
+    "output": "Innovatsion tovarlar, ishlar va xizmatlar",
+    "rd": "Ilmiy-tadqiqot xarajatlari",
+    "industryShare": "Sanoatga potensial aloqador loyihalar ulushi"
   }
 }

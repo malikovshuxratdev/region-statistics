@@ -1,9 +1,14 @@
 import { useTranslation } from 'react-i18next'
 
 import { METRIC_IDS, type MetricId } from '@/features/regions/constants'
-import { Select } from '@/shared/ui'
+import { SegmentedControl } from '@/shared/ui'
 
-/** The source page's metric drop-down (eight long names fit a list better than tabs). */
+/**
+ * All eight metrics as one row of buttons (wraps on narrow widths), so every
+ * option is visible at once, as in the first version. The buttons carry short
+ * names; the full name with "2024, mlrd so'm" is in the ranking title and the
+ * legend shows the unit.
+ */
 export function MetricSelect({
   value,
   onChange,
@@ -15,12 +20,12 @@ export function MetricSelect({
 }) {
   const { t } = useTranslation()
   return (
-    <Select<MetricId>
+    <SegmentedControl<MetricId>
       label={t('map.metric')}
       value={value}
       onChange={onChange}
-      options={METRIC_IDS.map((id) => ({ value: id, label: t(`metrics.${id}`) }))}
       className={className}
+      options={METRIC_IDS.map((id) => ({ value: id, label: t(`metricsShort.${id}`) }))}
     />
   )
 }

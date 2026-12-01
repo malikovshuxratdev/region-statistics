@@ -24,7 +24,7 @@ export function ComparisonSection({
       <SectionHeading
         id="taqqoslash"
         title={t('compare.title')}
-        actions={<MetricSelect value={metric} onChange={onMetric} className="no-print w-full sm:w-[420px]" />}
+        actions={<MetricSelect value={metric} onChange={onMetric} className="no-print" />}
       />
       <RegionRanking regions={regions} metric={metric} selectedKey={selectedKey} onSelect={onSelect} />
     </section>
