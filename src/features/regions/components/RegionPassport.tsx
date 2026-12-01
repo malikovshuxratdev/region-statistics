@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import { RiArrowDownSLine, RiCloseLine } from '@remixicon/react'
+import { RiArrowDownSLine } from '@remixicon/react'
 
 import type { RegionKey, RegionSummary } from '@/features/regions/types'
 import { formatDecimal, formatInt } from '@/shared/helpers'
@@ -10,31 +10,19 @@ export function RegionPassport({
   region,
   regions,
   onSelect,
-  onClear,
 }: {
   region: RegionSummary
   regions: RegionSummary[]
   onSelect: (key: RegionKey) => void
-  onClear: () => void
 }) {
   const { t } = useTranslation()
   const mlrd = t('passport.mlrd')
   return (
     <div className="flex h-full flex-col gap-5">
       <div className="flex flex-col gap-1.5">
-        <div className="flex items-center justify-between gap-3">
-          <label htmlFor="passport-region" className="text-xs font-bold tracking-[0.12em] text-muted uppercase">
-            {t('passport.eyebrow')}
-          </label>
-          <button
-            type="button"
-            onClick={onClear}
-            className="no-print -my-1 inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[12.5px] font-semibold text-muted transition-colors hover:bg-surface-2 hover:text-ink"
-          >
-            <RiCloseLine aria-hidden className="size-4" />
-            {t('passport.clear')}
-          </button>
-        </div>
+        <label htmlFor="passport-region" className="text-xs font-bold tracking-[0.12em] text-muted uppercase">
+          {t('passport.eyebrow')}
+        </label>
         <div className="relative">
           <select
             id="passport-region"

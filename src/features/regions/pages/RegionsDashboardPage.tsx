@@ -13,8 +13,8 @@ import { HeroSection } from './sections/HeroSection'
 import { MapSection } from './sections/MapSection'
 import { RegionDetailSection } from './sections/RegionDetailSection'
 
-/** Nothing is selected until the user picks a region (map, list or ranking). */
-const NO_REGION = '' as const
+/** Selected when the page opens; the user then picks any region (map, list or ranking). */
+const DEFAULT_REGION: RegionKey = 'tashkent-city'
 
 /**
  * Region statistics from texnologik_karta.html: national figures → map with
@@ -23,7 +23,7 @@ const NO_REGION = '' as const
 export function RegionsDashboardPage() {
   const { t } = useTranslation()
   const { data: regions, isPending, isError, refetch } = useRegionsQuery()
-  const [regionKey, setRegionKey] = useUrlParam<RegionKey | typeof NO_REGION>('hudud', NO_REGION)
+  const [regionKey, setRegionKey] = useUrlParam<RegionKey>('hudud', DEFAULT_REGION)
   const [metric, setMetric] = useUrlParam<MetricId>('korsatkich', DEFAULT_METRIC, METRIC_IDS)
 
   if (isPending) {
@@ -49,16 +49,14 @@ export function RegionsDashboardPage() {
     )
   }
 
-  const selected = regions.find((r) => r.key === regionKey)
-  const select = (key: RegionKey) => setRegionKey(key)
-  const clear = () => setRegionKey(NO_REGION)
+  const selected = regions.find((r) => r.key === regionKey) ?? regions.find((r) => r.key === DEFAULT_REGION) ?? regions[0]
 
   return (
     <Container className="flex flex-col gap-14">
       <HeroSection regions={regions} />
-      <MapSection regions={regions} selected={selected} metric={metric} onMetric={setMetric} onSelect={select} onClear={clear} />
+      <MapSection regions={regions} selected={selected} metric={metric} onMetric={setMetric} onSelect={setRegionKey} />
       <RegionDetailSection region={selected} />
-      <ComparisonSection regions={regions} metric={metric} selectedKey={selected?.key} onMetric={setMetric} onSelect={select} />
+      <ComparisonSection regions={regions} metric={metric} selectedKey={selected.key} onMetric={setMetric} onSelect={setRegionKey} />
     </Container>
   )
 }

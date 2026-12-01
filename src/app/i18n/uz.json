@@ -63,17 +63,11 @@
     "innovation": "Innovatsion xarajatlar",
     "output": "Innovatsion tovarlar, ishlar va xizmatlar",
     "rd": "Ilmiy-tadqiqot va ishlanmalar xarajatlari",
-    "mlrd": "mlrd so‘m",
-    "placeholder": "Hududni tanlang",
-    "emptyTitle": "Hudud tanlanmagan",
-    "emptyText": "Xaritada yoki quyidagi ro‘yxatda hududni bosing — uning pasporti, ilmiy loyihalari va tashkilotlari ochiladi.",
-    "clear": "Tanlovni bekor qilish"
+    "mlrd": "mlrd so‘m"
   },
   "detail": {
     "loyihalar": "Ilmiy loyihalar reyestri",
-    "tashkilotlar": "Ilmiy tashkilotlar va izlanuvchilar",
-    "emptyTitle": "Loyihalar va tashkilotlar",
-    "emptyText": "Hudud tanlangach, shu yerda uning ilmiy loyihalar reyestri va ilmiy tashkilotlari chiqadi."
+    "tashkilotlar": "Ilmiy tashkilotlar va izlanuvchilar"
   },
   "orgs": {
     "title": "Ilmiy tashkilotlar va izlanuvchilar",

@@ -35,5 +35,5 @@ src/
 └── styles/         Tailwind + dizayn tokenlari (faqat yorug')
 ```
 
-Sahifa ochilganda hech qaysi hudud tanlanmagan bo'ladi. Tanlangan hudud, ko'rsatkich va bo'lim URL'da saqlanadi
+Sahifa ochilganda Toshkent shahri tanlangan bo'ladi. Tanlangan hudud, ko'rsatkich va bo'lim URL'da saqlanadi
 (`?hudud=navoi&korsatkich=industryShare&bolim=tashkilotlar`) — havolani ulashish mumkin.
