@@ -18,7 +18,6 @@ export function SiteHeader() {
         <Container className="flex flex-col-reverse gap-5 py-7 sm:flex-row sm:items-center sm:justify-between sm:py-9">
           <div className="min-w-0">
             <h1 className="text-[26px] leading-tight font-extrabold tracking-tight sm:text-[34px]">{t('hero.title')}</h1>
-            <p className="mt-2 text-[14.5px] text-[#b9d4e7] sm:text-[15.5px]">{t('hero.subtitle')}</p>
           </div>
           {/* Agency logo (white, transparent background — from the agency's presentation) with its name. */}
           <div className="flex shrink-0 items-center gap-3">
@@ -29,7 +28,7 @@ export function SiteHeader() {
               height={207}
               className="h-11 w-auto sm:h-16"
             />
-            <p className="max-w-[11rem] text-[12px] leading-[1.25] font-extrabold tracking-[0.08em] text-white uppercase sm:text-[14px]">
+            <p className="text-[12px] leading-tight font-extrabold tracking-[0.06em] whitespace-nowrap text-white uppercase sm:text-[14px]">
               {t('hero.agency')}
             </p>
           </div>
