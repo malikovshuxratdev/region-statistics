@@ -35,11 +35,11 @@ export type Region = {
   companies: number
   /** trln so'm */
   volume: number
-  /** Innovatsion xarajatlar, 2024, mlrd so'm */
+  /** Innovatsion xarajatlar, 2025, mlrd so'm */
   innovation: number
-  /** Innovatsion tovarlar, ishlar va xizmatlar, 2024, mlrd so'm */
+  /** Innovatsion tovarlar, ishlar va xizmatlar, 2025, mlrd so'm */
   output: number
-  /** Ilmiy-tadqiqot va ishlanmalar xarajatlari, 2024, mlrd so'm */
+  /** Ilmiy-tadqiqot va ishlanmalar xarajatlari, 2025, mlrd so'm */
   rd: number
   sectors: string[]
   tech: string

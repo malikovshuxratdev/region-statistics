@@ -6,7 +6,7 @@ import { SegmentedControl } from '@/shared/ui'
 /**
  * All eight metrics as one row of buttons (wraps on narrow widths), so every
  * option is visible at once, as in the first version. The buttons carry short
- * names; the full name with "2024, mlrd so'm" is in the ranking title and the
+ * names; the full name with "2025, mlrd so'm" is in the ranking title and the
  * legend shows the unit.
  */
 export function MetricSelect({

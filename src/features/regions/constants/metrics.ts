@@ -16,7 +16,7 @@ export const METRIC_IDS = [
 
 export type MetricId = (typeof METRIC_IDS)[number]
 
-/** Metrics measured in mlrd so'm for 2024 (Stat.uz, innovatsion faoliyat). */
+/** Metrics measured in mlrd so'm for 2025 (Stat.uz, innovatsion faoliyat). */
 export const INNOVATION_METRICS: readonly MetricId[] = ['innovation', 'output', 'rd']
 
 export const metricValue = (region: RegionSummary, metric: MetricId) => region[metric]

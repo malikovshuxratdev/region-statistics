@@ -18,15 +18,15 @@
     "researchers": "Ilmiy kadrlar bazasi",
     "researchersSub": "Respublika bo‘yicha",
     "innovation": "Innovatsion xarajatlar",
-    "innovationSub": "mlrd so‘m · 2024",
+    "innovationSub": "mlrd so‘m · 2025",
     "output": "Innovatsion tovarlar, ishlar va xizmatlar",
-    "outputSub": "mlrd so‘m · 2024",
+    "outputSub": "mlrd so‘m · 2025",
     "rd": "Ilmiy-tadqiqot va ishlanmalar xarajatlari",
-    "rdSub": "mlrd so‘m · 2024",
+    "rdSub": "mlrd so‘m · 2025",
     "innovators": "Innovatsiya joriy qilgan tashkilotlar",
-    "innovatorsSub": "ta · 2024 · respublika",
+    "innovatorsSub": "ta · 2025 · respublika",
     "groupIndustry": "Sanoat va ilm-fan",
-    "groupInnovation": "Innovatsion faoliyat · 2024"
+    "groupInnovation": "Innovatsion faoliyat · 2025"
   },
   "map": {
     "title": "Hududlar xaritasi",
@@ -34,16 +34,16 @@
     "metric": "Ko‘rsatkich",
     "low": "Past",
     "high": "Yuqori",
-    "unit2024": "mlrd so‘m · 2024"
+    "unitInnovation": "mlrd so‘m · 2025"
   },
   "metrics": {
     "volume": "Sanoat hajmi",
     "companies": "Korxonalar soni",
     "projectCount": "Loyihalar soni",
     "accepted": "Qabul qilingan izlanuvchilar",
-    "innovation": "Innovatsion xarajatlar (2024, mlrd so‘m)",
-    "output": "Innovatsion tovarlar, ishlar va xizmatlar (2024, mlrd so‘m)",
-    "rd": "Ilmiy-tadqiqot xarajatlari (2024, mlrd so‘m)",
+    "innovation": "Innovatsion xarajatlar (2025, mlrd so‘m)",
+    "output": "Innovatsion tovarlar, ishlar va xizmatlar (2025, mlrd so‘m)",
+    "rd": "Ilmiy-tadqiqot xarajatlari (2025, mlrd so‘m)",
     "industryShare": "Sanoatga potensial aloqador loyihalar ulushi",
     "scienceIndex": "Fan–sanoat mosligi indeksi (2026, 0–1)",
     "scienceTopics": "Tasdiqlangan ilmiy mavzular (2026)"
@@ -61,7 +61,7 @@
     "firms": "Tayanch korxonalar (misollar)",
     "potential": "Ilmiy salohiyat",
     "potentialText": "{{linked}} ta potensial sanoat loyihasi / {{total}} ta loyiha · {{technical}} nafar texnik va tabiiy fanlar bo‘yicha tadqiqotchi",
-    "innovationTitle": "Innovatsion faoliyat · 2024",
+    "innovationTitle": "Innovatsion faoliyat · 2025",
     "innovation": "Innovatsion xarajatlar",
     "output": "Innovatsion tovarlar, ishlar va xizmatlar",
     "rd": "Ilmiy-tadqiqot va ishlanmalar xarajatlari",

@@ -7,7 +7,7 @@ type Kpi = { id: string; value: string }
 
 /**
  * The source page's eight national figures: four on industry and science,
- * four on innovation in 2024 (Stat.uz). Republic-level innovation totals
+ * four on innovation in 2025 (Stat.uz). Republic-level innovation totals
  * are quoted from the source, not summed from the regions.
  */
 export function HeroSection({ regions }: { regions: RegionSummary[] }) {
