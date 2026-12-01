@@ -12,7 +12,7 @@ const LISTED: readonly CellType[] = ['cluster', 'gap', 'lead']
 const formatIndex = (value: number) => value.toFixed(2).replace('.', ',')
 const signed = (value: number) => `${value > 0 ? '+' : value < 0 ? '−' : ''}${formatInt(Math.abs(value))}`
 
-/** Passport block: the region's fan–sanoat index, its typed cells and scientific balance. */
+/** Passport block: the region's topics-to-industry fit index, its typed cells and scientific balance. */
 export function RegionSciencePanel({ regionKey }: { regionKey: RegionKey }) {
   const { t } = useTranslation()
   const { data } = useScienceQuery()

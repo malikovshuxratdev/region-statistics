@@ -41,12 +41,12 @@
     "volume": "Sanoat hajmi",
     "companies": "Korxonalar soni",
     "projectCount": "Loyihalar soni",
-    "accepted": "Qabul qilingan izlanuvchilar",
+    "accepted": "Tadqiqotchilar",
     "innovation": "Innovatsion xarajatlar (2025, mlrd so‘m)",
     "output": "Innovatsion tovarlar, ishlar va xizmatlar (2025, mlrd so‘m)",
     "rd": "Ilmiy-tadqiqot xarajatlari (2025, mlrd so‘m)",
     "industryShare": "Sanoatga potensial aloqador loyihalar ulushi",
-    "scienceIndex": "Fan–sanoat mosligi indeksi (2026, 0–1)",
+    "scienceIndex": "Ilmiy ish mavzularining sanoat ehtiyojiga mosligi (2026, indeks 0–1)",
     "scienceTopics": "Tasdiqlangan ilmiy mavzular (2026)"
   },
   "passport": {
@@ -55,7 +55,7 @@
     "volume": "Sanoat hajmi",
     "projects": "Ilmiy loyihalar",
     "projectsSub": "manzil bo‘yicha",
-    "accepted": "Izlanuvchilar",
+    "accepted": "Tadqiqotchilar",
     "acceptedSub": "qisman hududiy tasnif",
     "sectors": "Sanoat ixtisoslashuvi",
     "tech": "Ustuvor texnologiyalar (taklif)",
@@ -122,12 +122,12 @@
     "volume": "Sanoat hajmi",
     "companies": "Korxonalar soni",
     "projectCount": "Loyihalar soni",
-    "accepted": "Qabul qilingan izlanuvchilar",
+    "accepted": "Tadqiqotchilar",
     "innovation": "Innovatsion xarajatlar",
     "output": "Innovatsion tovarlar, ishlar va xizmatlar",
     "rd": "Ilmiy-tadqiqot xarajatlari",
     "industryShare": "Sanoatga potensial aloqador loyihalar ulushi",
-    "scienceIndex": "Fan–sanoat mosligi",
+    "scienceIndex": "Ilmiy ish mavzularining sanoat ehtiyojiga mosligi",
     "scienceTopics": "Ilmiy mavzular (2026)"
   },
   "science": {
@@ -138,8 +138,8 @@
       "topicsSub": "2026 · daraja.ilmiy.uz",
       "classified": "Sanoat va agro tarmoqlari mavzulari",
       "classifiedSub": "jami mavzularning {{share}}%i",
-      "index": "Fan–sanoat mosligi indeksi",
-      "indexSub": "respublika · 0 — mos emas, 1 — toʻliq mos",
+      "index": "Ilmiy ish mavzularining sanoat ehtiyojiga mosligi",
+      "indexSub": "indeks · respublika · 0 — mos emas, 1 — toʻliq mos",
       "clusters": "Ilmiy-ishlab chiqarish klasterlari",
       "clustersSub": "fan ham, sanoat ham kuchli",
       "gaps": "Ilmiy boʻshliqlar",
@@ -230,7 +230,7 @@
       "indicator": "Koʻrsatkich"
     },
     "region": {
-      "title": "Fan–sanoat mosligi · 2026",
+      "title": "Ilmiy ish mavzularining sanoat ehtiyojiga mosligi · 2026",
       "high": "Yuqori moslik",
       "mid": "Oʻrtacha moslik",
       "low": "Fan mahalliy sanoatdan uzilgan",

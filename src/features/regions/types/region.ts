@@ -60,7 +60,7 @@ export type RegionSummary = Region & {
   industryShare: number
   /** Ilmiy-texnologik xarita (2026); absent if that file failed to load. */
   science?: RegionScience
-  /** Fan–sanoat mosligi indeksi, 0…1 (0 when unknown). */
+  /** Ilmiy ish mavzularining sanoat ehtiyojiga mosligi (indeks), 0…1; 0 when unknown. */
   scienceIndex: number
   /** Approved dissertation topics in 2026 (all fields). */
   scienceTopics: number

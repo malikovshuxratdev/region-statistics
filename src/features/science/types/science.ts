@@ -31,7 +31,7 @@ export type MapCell = {
 }
 
 export type RegionScience = {
-  /** Fan–sanoat mosligi indeksi, 0…1. */
+  /** Ilmiy ish mavzularining sanoat ehtiyojiga mosligi (indeks), 0…1. */
   index: number
   /** Topics in the 13 map sectors. */
   sectorTopics: number
