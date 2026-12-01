@@ -1,0 +1,1 @@
+export { RegionsDashboardPage } from './pages'

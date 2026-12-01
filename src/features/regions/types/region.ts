@@ -1,0 +1,53 @@
+export type RegionKey =
+  | 'andijon'
+  | 'namangan'
+  | 'fergana'
+  | 'karakalpakstan'
+  | 'khorezm'
+  | 'navoi'
+  | 'surkhandarya'
+  | 'tashkent-region'
+  | 'syrdarya'
+  | 'jizzakh'
+  | 'bukhara'
+  | 'kashkadarya'
+  | 'tashkent-city'
+  | 'samarkand'
+
+/** One row of the project register, as in texnologik_karta.html. */
+export type Project = {
+  title: string
+  org: string
+  type: string
+  field: string
+  period: string
+  /** So'm; null when the source has no amount. */
+  amount: number | null
+  /** "Potensial" in the source's "Saralash" column. */
+  industry: boolean
+}
+
+export type Region = {
+  key: RegionKey
+  name: string
+  companies: number
+  /** trln so'm */
+  volume: number
+  sectors: string[]
+  tech: string
+  firms: string
+  researchers: number
+  accepted: number
+  technical: number
+  organizations: { name: string; people: number }[]
+  projects: Project[]
+}
+
+export type RegionsDataset = { regions: Region[] }
+
+export type RegionSummary = Region & {
+  projectCount: number
+  industryCount: number
+  /** 0–100, computed exactly as the source page does: potensial / jami. */
+  industryShare: number
+}

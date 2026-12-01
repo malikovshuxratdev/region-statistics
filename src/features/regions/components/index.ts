@@ -1,0 +1,6 @@
+export * from './MapLegend'
+export * from './OrganizationsTable'
+export * from './ProjectRegistry'
+export * from './RegionPassport'
+export * from './RegionRanking'
+export * from './UzMap'

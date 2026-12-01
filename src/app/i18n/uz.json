@@ -1,0 +1,87 @@
+{
+  "units": {
+    "trlnSom": "trln so‘m"
+  },
+  "state": {
+    "errorTitle": "Maʼlumotlarni yuklab boʻlmadi",
+    "retry": "Qayta urinish"
+  },
+  "hero": {
+    "eyebrow": "O‘zbekiston · Hududiy texnologik karta",
+    "title": "Hududiy texnologik karta",
+    "subtitle": "Sanoat ixtisoslashuvi × ilmiy loyihalar × ilmiy kadrlar | 2021–2026",
+    "companies": "Sanoat korxonalari",
+    "companiesSub": "2025-yil 1-iyul",
+    "volume": "Sanoat hajmi",
+    "volumeSub": "trln so‘m · hududlar yig‘indisi",
+    "projects": "Ilmiy loyiha yozuvlari",
+    "projectsSub": "2021–2026 · respublika",
+    "researchers": "Ilmiy kadrlar bazasi",
+    "researchersSub": "Noyob shaxslar · respublika"
+  },
+  "map": {
+    "title": "Hududlar xaritasi",
+    "hint": "Hududni bosing yoki ro‘yxatdan tanlang.",
+    "low": "Past",
+    "high": "Yuqori"
+  },
+  "metrics": {
+    "volume": "Sanoat hajmi",
+    "companies": "Korxonalar soni",
+    "projectCount": "Loyihalar soni",
+    "accepted": "Qabul qilingan izlanuvchilar",
+    "industryShare": "Sanoatga potensial aloqador loyihalar ulushi"
+  },
+  "passport": {
+    "eyebrow": "Hududiy pasport",
+    "companies": "Korxonalar",
+    "volume": "Sanoat hajmi",
+    "projects": "Ilmiy loyihalar",
+    "projectsSub": "manzil bo‘yicha",
+    "accepted": "Qabul maqomidagi izlanuvchilar",
+    "acceptedSub": "qisman hududiy tasnif",
+    "sectors": "Sanoat ixtisoslashuvi",
+    "tech": "Ustuvor texnologiyalar (taklif)",
+    "firms": "Tayanch korxonalar (misollar)",
+    "potential": "Ilmiy salohiyat",
+    "potentialText": "{{linked}} ta potensial sanoat loyihasi / {{total}} ta loyiha · {{technical}} nafar texnik va tabiiy fanlarda qabul maqomida",
+    "potentialNote": "Jami hududga biriktirilgan noyob shaxslar: {{researchers}}. Aniq sanoat muvofiqligi: baholanmagan."
+  },
+  "detail": {
+    "loyihalar": "Ilmiy loyihalar reyestri",
+    "tashkilotlar": "Ilmiy tashkilotlar va izlanuvchilar"
+  },
+  "orgs": {
+    "title": "Ilmiy tashkilotlar va izlanuvchilar",
+    "note": "Tashkilot nomidan aniqlangan hududlar; to‘liq ro‘yxat emas.",
+    "org": "Tashkilot",
+    "people": "Shaxslar"
+  },
+  "registry": {
+    "title": "{{name}} · Ilmiy loyihalar ({{count}})",
+    "csv": "CSV yuklash",
+    "search": "Qidirish",
+    "filter": "Saralash",
+    "all": "Barcha loyihalar",
+    "industry": "Sanoatga potensial aloqador",
+    "potential": "Potensial",
+    "other": "Boshqa",
+    "pagination": "Sahifalar",
+    "prev": "Oldingi",
+    "next": "Keyingi",
+    "col": {
+      "title": "Loyiha mavzusi",
+      "org": "Ijrochi tashkilot",
+      "field": "Fan / turi",
+      "period": "Muddat",
+      "amount": "Mablag‘, so‘m",
+      "sort": "Saralash"
+    }
+  },
+  "compare": {
+    "title": "Hududlar taqqoslanishi"
+  },
+  "method": {
+    "title": "Metodika va manbalar"
+  }
+}
