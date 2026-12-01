@@ -15,9 +15,24 @@ export function SiteHeader() {
   return (
     <>
       <header className="bg-navy text-white">
-        <Container className="py-7 sm:py-9">
-          <h1 className="text-[24px] leading-tight font-extrabold tracking-tight sm:text-[32px]">{t('hero.title')}</h1>
-          <p className="mt-2 text-[14.5px] text-[#b9d4e7] sm:text-[15.5px]">{t('hero.subtitle')}</p>
+        <Container className="flex flex-col-reverse gap-5 py-7 sm:flex-row sm:items-center sm:justify-between sm:py-9">
+          <div className="min-w-0">
+            <h1 className="text-[26px] leading-tight font-extrabold tracking-tight sm:text-[34px]">{t('hero.title')}</h1>
+            <p className="mt-2 text-[14.5px] text-[#b9d4e7] sm:text-[15.5px]">{t('hero.subtitle')}</p>
+          </div>
+          {/* Agency logo (white, transparent background — from the agency's presentation) with its name. */}
+          <div className="flex shrink-0 items-center gap-3">
+            <img
+              src={`${import.meta.env.BASE_URL}images/ira-logo.png`}
+              alt={t('hero.agencyLogo')}
+              width={160}
+              height={207}
+              className="h-11 w-auto sm:h-16"
+            />
+            <p className="max-w-[11rem] text-[12px] leading-[1.25] font-extrabold tracking-[0.08em] text-white uppercase sm:text-[14px]">
+              {t('hero.agency')}
+            </p>
+          </div>
         </Container>
       </header>
       <nav aria-label={t('nav.label')} className="no-print sticky top-0 z-20 border-b border-line bg-bg/90 backdrop-blur">

@@ -7,7 +7,7 @@
     "retry": "Qayta urinish"
   },
   "hero": {
-    "title": "O‘zbekiston · Hududiy texnologik karta",
+    "title": "Ilmiy-texnologik xarita",
     "subtitle": "Sanoat ixtisoslashuvi × ilmiy loyihalar × ilmiy kadrlar | 2021–2026",
     "companies": "Sanoat korxonalari",
     "companiesSub": "2025-yil 1-iyul",
@@ -26,7 +26,9 @@
     "innovators": "Innovatsiya joriy qilgan tashkilotlar",
     "innovatorsSub": "ta · 2025 · respublika",
     "groupIndustry": "Sanoat va ilm-fan",
-    "groupInnovation": "Innovatsion faoliyat · 2025"
+    "groupInnovation": "Innovatsion faoliyat · 2025",
+    "agency": "Innovatsion rivojlanish agentligi",
+    "agencyLogo": "Innovatsion rivojlanish agentligi logotipi"
   },
   "map": {
     "title": "Hududlar xaritasi",
@@ -115,7 +117,7 @@
     "map": "Xarita",
     "region": "Hudud",
     "compare": "Taqqoslash",
-    "science": "Ilmiy-texnologik xarita"
+    "science": "Fan va sanoat"
   },
   "metricsShort": {
     "volume": "Sanoat hajmi",
@@ -130,7 +132,7 @@
     "scienceTopics": "Ilmiy mavzular (2026)"
   },
   "science": {
-    "title": "Ilmiy-texnologik xarita",
+    "title": "Fan va sanoat mosligi, hududlararo transfer",
     "subtitle": "Tadqiqot mavzularining hududlar ixtisoslashuvi va korxonalar profili bilan bogʻliqligi hamda hududlararo transfer imkoniyatlari · 2026",
     "kpi": {
       "topics": "Tasdiqlangan tadqiqot mavzulari",
@@ -207,7 +209,7 @@
       "km": "Masofa, km"
     },
     "card": {
-      "title": "Tarmoq boʻyicha transfer kartasi",
+      "title": "Tarmoq boʻyicha transfer",
       "pick": "Tarmoq",
       "summary": "{{topics}} mavzu · nomuvofiqlik {{mismatch}}% · transfer salohiyati ≈{{potential}} mavzu",
       "needs": "Ishlanmalarga ehtiyoji katta hududlar",
