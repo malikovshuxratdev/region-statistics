@@ -6,7 +6,6 @@ const SECTIONS = [
   ['xarita', 'map'],
   ['hudud', 'region'],
   ['taqqoslash', 'compare'],
-  ['band4', 'band4'],
   ['band7', 'band7'],
   ['manbalar', 'sources'],
 ] as const

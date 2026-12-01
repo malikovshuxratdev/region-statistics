@@ -1,68 +1,12 @@
 /**
- * Content of "4_7_band_asoslantirish.docx", transliterated from Cyrillic to
- * Latin script. Nothing is added or reworded. Left out on request: the
- * subtitle about the discussion with the President and section III (the
- * oral briefing text); also the one line about the Word conversion of the
- * calculator.
+ * Section II (7-band) of "4_7_band_asoslantirish.docx", transliterated from
+ * Cyrillic to Latin script. Nothing is added or reworded. Left out on
+ * request: the document title, intro and subtitle, section I (4-band) and
+ * section III (the oral briefing text); also the one line about the Word
+ * conversion of the calculator.
  */
 
-export const DOC = {
-  title: '4 va 7-bandlardagi tashabbuslarni asoslash',
-  intro:
-    '4-band ilm-fan va sanoat kooperatsiyasining amaliy mexanizmini, 7-band esa ushbu mexanizmni respublika miqyosida muvofiqlashtirish, rejalashtirish va monitoring qilish tizimini nazarda tutadi.',
-} as const
-
 export type QA = { q: string; a: string }
-
-/* ───────────── I. Universitetlar uchun sanoat buyurtmasi (4-band) ───────────── */
-
-export const BAND4 = {
-  title: 'Universitetlar uchun sanoat buyurtmasi (4-band)',
-  needTitle: '1. Tashabbusning zarurati',
-  need: [
-    '2021–2026-yillardagi ilmiy loyihalar va doktorantura maʼlumotlarining dastlabki tahlili hududlarning sanoat ixtisoslashuvi bilan ilmiy tadqiqotlar oʻrtasidagi muvofiqlikni kuchaytirish zarurligini koʻrsatadi. Andijonda avtomobil komponentlari, mexatronika, robototexnika va elektromobillar; Navoiyda togʻ-kon va metallurgiya; Fargʻonada katalizatorlar, polimerlar va texnologik chiqindilarni qayta ishlash boʻyicha maqsadli tadqiqotlar portfelini kengaytirish imkoniyati mavjud.',
-    'Asosiy yangilik — sanoatga yoʻnaltirilgan amaliy va innovatsion loyihani moliyalashtirishdan oldin potensial isteʼmolchi, sanoat sinovi maydoni va natijani qabul qilish mezonlarini belgilash. Fundamental tadqiqotlarga mazkur talab tatbiq etilmaydi.',
-  ],
-  mechanismTitle: '2. Amalga oshirish mexanizmi',
-  mechanism: [
-    { who: 'Korxona', what: '3–5 yillik texnologik ehtiyojlar va muammolarni taqdim etadi.' },
-    { who: 'Agentlik', what: 'texnik topshiriq va maqsadli ilmiy tanlovni shakllantiradi.' },
-    { who: 'Universitet yoki ilmiy tashkilot', what: 'tadqiqot, tajriba namunasi va texnologiyani yaratadi.' },
-    { who: 'Korxona va ilmiy jamoa', what: 'sanoat sinovini oʻtkazib, texnik va iqtisodiy samaradorlikni baholaydi.' },
-    { who: 'Sinov muvaffaqiyatli boʻlsa', what: 'litsenziya shartnomasi, joriy etish yoki startap tashkil etish.' },
-    { who: 'Natija', what: 'korxona iqtisodiy samarasi, universitet daromadi va olimning ragʻbatlantirilishi.' },
-  ],
-  questionsTitle: '3. Kutilishi mumkin boʻlgan savollar',
-  questions: [
-    { q: 'Hozirgi grant tizimidan farqi nimada?', a: 'Korxonaning texnologik ehtiyoji, sinov maydoni va qabul mezonlari oldindan belgilanadi.' },
-    { q: 'Korxona manfaati nimada?', a: 'Importga muqobil yechimlar, tannarx va energiya sarfini kamaytirish, yangi mahsulot yaratish.' },
-    { q: 'Universitet manfaati nimada?', a: 'Xoʻjalik shartnomalari, litsenziya, texnologik xizmatlar va intellektual mulkdan daromad.' },
-    {
-      q: 'Korxona mablagʻ ajratmasa-chi?',
-      a: 'Ustuvor vazifalar davlat ilmiy buyurtmasi orqali, tijorat ahamiyati yuqori loyihalar ulushli moliyalashtirish orqali qoʻllab-quvvatlanishi mumkin.',
-    },
-    {
-      q: 'Natija qabul qilinmasa-chi?',
-      a: 'Texnik topshiriq mezonlari boʻyicha mustaqil ekspertiza va sinov; kamchiliklarni bartaraf etish yoki tegishli qaror qabul qilish.',
-    },
-    { q: 'Yangi tashkilot kerakmi?', a: 'Mavjud vazirliklar, Agentlik, korxonalar va ilmiy tashkilotlar orqali amalga oshirish mumkin.' },
-    {
-      q: 'Natija qanday oʻlchanadi?',
-      a: 'Sanoat sinovlari, joriy etilgan texnologiyalar, iqtisodiy samara, korxona mablagʻi va universitet daromadi.',
-    },
-    { q: 'Fundamental fanga taʼsiri?', a: 'Fundamental fan yangi bilim va ilmiy ahamiyat mezonlari asosida alohida baholanadi.' },
-  ] satisfies QA[],
-  legalTitle: '4. Huquqiy asoslar',
-  legalHead: ['Hujjat', 'Tashabbus bilan bogʻliqligi'],
-  legal: [
-    { doc: 'OʻRQ–576, «Ilm-fan va ilmiy faoliyat toʻgʻrisida»', link: 'Ilm-fan, taʼlim va ishlab chiqarish integratsiyasi' },
-    { doc: 'OʻRQ–630, «Innovatsion faoliyat toʻgʻrisida»', link: 'Innovatsion ishlanmalar va tijoratlashtirish' },
-    { doc: 'VMning 2020-yil 9-martdagi 133-son qarori', link: 'Davlat ilmiy dasturlarini shakllantirish va amalga oshirish' },
-    { doc: '2026-yil 11-fevraldagi PQ–59-son qaror', link: 'Startaplar ekotizimi va tadqiqot markazlari' },
-  ],
-  legalNote:
-    'PQ–59-son qaror bilan «Oliygohlar — startaplar generatori» dasturi va istiqbolli startaplarga 20 ming AQSH dollarigacha investitsiya kiritish mexanizmi nazarda tutilgan (https://lex.uz/uz/acts/8046189). Huquqiy normalarning amaldagi tahriri taqdimotdan oldin tekshirilishi lozim.',
-} as const
 
 /* ───────────── II. Oʻzbekistonning ilmiy-texnologik rivojlanish xaritasi (7-band) ───────────── */
 
