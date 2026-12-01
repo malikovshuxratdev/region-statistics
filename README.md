@@ -1,4 +1,4 @@
-# Hududiy texnologik karta
+# Region Statistics
 
 O'zbekiston 14 hududi kesimida: sanoat korxonalari, ularga mos ilmiy loyihalar va
 ularning amalga oshirilganlik darajasi, ilmiy kadrlar va ilmiy mavzular.
