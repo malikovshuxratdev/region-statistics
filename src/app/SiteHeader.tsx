@@ -6,8 +6,6 @@ const SECTIONS = [
   ['xarita', 'map'],
   ['hudud', 'region'],
   ['taqqoslash', 'compare'],
-  ['band7', 'band7'],
-  ['manbalar', 'sources'],
 ] as const
 
 /** Navy page header, as in the source page, plus a sticky row of section links. */

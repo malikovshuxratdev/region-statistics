@@ -116,8 +116,6 @@
     "label": "Bo‘limlar",
     "map": "Xarita",
     "region": "Hudud",
-    "compare": "Taqqoslash",
-    "band7": "7-band",
-    "sources": "Manbalar"
+    "compare": "Taqqoslash"
   }
 }
